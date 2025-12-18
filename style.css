@@ -1,0 +1,43 @@
+  :root {
+            --primaria: #3b82f6;
+            --primaria-escura: #2563eb;
+            --sucesso: #10b981;
+            --perigo: #ef4444;
+            --aviso: #f59e0b;
+        }
+
+        .logotipo {
+            width: 30%;
+        }
+        
+        .tarefa-concluida {
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+        
+        .prioridade-alta { border-left: 4px solid #ef4444; }
+        .prioridade-media { border-left: 4px solid #f59e0b; }
+        .prioridade-baixa { border-left: 4px solid #10b981; }
+        
+        .entrada-suave {
+            animation: entradaSuave 0.3s ease-in-out;
+        }
+        
+        @keyframes entradaSuave {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .item-tarefa {
+            transition: all 0.2s ease;
+        }
+        
+        .item-tarefa:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .filtro-ativo {
+            background-color: #3b82f6;
+            color: white;
+        }
